@@ -1,0 +1,5 @@
+# settings.toml という名前にして CIRCUITPY ドライブに置く
+# 本物の値を書いた settings.toml は、コミットしないこと
+WIFI_SSID = "your-2.4GHz-ssid"
+WIFI_PASSWORD = "your-password"
+PC_MAC = "AA-BB-CC-DD-EE-FF"
